@@ -7,3 +7,5 @@
 !README.md
 !LICENSE
 !.gitignore
+!deploy/
+!deploy/docker-compose.yml
